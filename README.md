@@ -24,7 +24,7 @@ Chương trình sẽ hiển thị:
 
 ---
 
-## 2. Phiên bản 2: Mã hóa và giải mã AES_ECB không dùng thư viện có sẵn (Ảnh 2)
+## 2. Mã hóa và giải mã AES_ECB không dùng thư viện có sẵn 
 
 Chương trình cho phép tạo ra các đầu ra mã hóa ở định dạng **Hexadecimal (Hex)** và **Base64** và cho phép bạn chọn giữa Mã hóa hoặc Giải mã.
 
@@ -49,5 +49,6 @@ Với chế độ **Mã hoá**, chương trình sẽ hiển thị văn bản mã
 * **Hex value:** Văn bản mã hóa dưới dạng chuỗi Hexadecimal (ví dụ: `0x52d5c16618e3e76da0cbab8fffa3f709`).
 * **Base64 value:** Văn bản mã hóa được mã hóa Base64 (ví dụ: `b'utXBzhjj522gy6uP/6P3CQ=='`)
 
-Với chế độ giải mã, chương trình hiển thị bản rõ (plaintext) 
+Với chế độ giải mã, chương trình hiển thị bản rõ (plaintext) 128 bit.
+
 ---
